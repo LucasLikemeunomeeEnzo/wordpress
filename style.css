@@ -1,0 +1,149 @@
+/*
+Theme Name: Etec Adolpho Berezin
+Author: Enzo
+Description: O tema de escola
+Version: 1.1
+*/  
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: aqua;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    /* Mantém o min-height base, mas o scroll vai ser forçado pelo conteudo abaixo */
+    min-height: 100vh; 
+}
+
+/* --- HEADER / NAVBAR --- */
+.main-header {
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    padding: 10px 0;
+    /* O header fica fixo no topo? Se quiser, descomente as linhas abaixo: */
+    /* position: sticky; top: 0; z-index: 1000; */
+}
+
+.container-menu {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.custom-logo-link img, 
+.custom-logo {
+    max-width: 120px;
+    height: auto;
+    display: block;
+}
+
+.site-title h1 a {
+    text-decoration: none;
+    color: #333;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.main-nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.main-nav ul li a:hover {
+    color: #0073aa;
+}
+
+/* --- CONTEÚDO PRINCIPAL (AQUI ESTÁ O TRUQUE DO SCROLL) --- */
+.site-content {
+    max-width: 1200px;
+    width: 100%;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 8px;
+    
+    /* MUDANÇA: Isso força o conteúdo a ser maior que a tela */
+    min-height: 120vh; /* 120% da altura da tela -> Cria a barra de rolagem */
+}
+
+/* --- FOOTER (BRANCO) --- */
+.main-footer {
+    background-color: #ffffff;
+    color: #333333;
+    padding-top: 40px;
+    margin-top: auto; /* Garante que fique no final do fluxo */
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.05);
+}
+
+.container-footer {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding-bottom: 30px;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 250px;
+    margin: 10px;
+    text-align: center;
+}
+
+.footer-col h3 {
+    border-bottom: 2px solid aqua;
+    display: inline-block;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+    color: #000;
+}
+
+.footer-col p {
+    line-height: 1.6;
+    font-size: 14px;
+    color: #555;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.social-icons img {
+    width: 32px;
+    height: 32px;
+}
+
+.copyright {
+    background-color: #f0f0f0;
+    text-align: center;
+    padding: 15px;
+    font-size: 12px;
+    color: #333;
+    margin-top: 20px;
+}
